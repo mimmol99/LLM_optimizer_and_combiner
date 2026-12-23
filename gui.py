@@ -66,8 +66,8 @@ class LLMApp:
 
         # Initialize language model names
         self.openai_model_name = "gpt-4o-mini"
-        self.claude_model_name = "claude-3-5-sonnet-20240620"
-        self.google_model_name = "gemini/gemini-1.5-flash"
+        self.claude_model_name = "anthropic/claude-sonnet-5-6"
+        self.google_model_name = "gemini/gemini-3.8-flash"
 
         # Create model instances for interaction
         self.openai_model = LLM_Model(self.openai_model_name)
