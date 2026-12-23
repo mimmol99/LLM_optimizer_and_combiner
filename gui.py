@@ -65,7 +65,7 @@ class LLMApp:
         self.final_answer_text.pack(fill=tk.BOTH, expand=True)
 
         # Initialize language model names
-        self.openai_model_name = "gpt-4o-mini"
+        self.openai_model_name = "gpt-6-luna"
         self.claude_model_name = "anthropic/claude-sonnet-5-6"
         self.google_model_name = "gemini/gemini-3.8-flash"
 
