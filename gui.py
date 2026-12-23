@@ -9,7 +9,7 @@ from pathlib import Path
 import tkinter as tk
 from tkinter import filedialog, scrolledtext
 from tkinter import ttk
-import PyPDF2
+import pypdf
 from docx import Document
 
 load_dotenv(Path("./api_key.env"))
@@ -115,7 +115,7 @@ class LLMApp:
                 content = file.read()
         elif file_path.endswith('.pdf'):
             with open(file_path, 'rb') as file:
-                reader = PyPDF2.PdfReader(file)
+                reader = pypdf.PdfReader(file)
                 content = "\n".join(page.extract_text() for page in reader.pages if page.extract_text())
         elif file_path.endswith('.docx'):
             doc = Document(file_path)
