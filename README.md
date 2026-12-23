@@ -12,6 +12,8 @@ An other LLM model combines these answer in a final one.
 
 # Requirements
 
+Python 3.11 or newer.
+
 create a api_key.env file within the API_KEYS of the models you prefer to use.
 
 then install necessary packages through pip:

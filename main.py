@@ -17,8 +17,8 @@ os.environ["GEMINI_API_KEY"] = os.getenv("GOOGLE_API_KEY")
 def main():
     """Main function to run the AI model interactions."""
     openai_model_name = "gpt-4o-mini"
-    claude_model_name = "claude-3-5-sonnet-20240620"
-    google_model_name = "gemini/gemini-1.5-flash"
+    claude_model_name = "anthropic/claude-sonnet-5-6"
+    google_model_name = "gemini/gemini-3.8-flash"
 
     openai_model = LLM_Model(openai_model_name)
     claude_model = LLM_Model(claude_model_name)
